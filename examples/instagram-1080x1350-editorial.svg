@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Plantilla reticular generada por svggrid CLI v1.0.0. Cada capa es un grupo <g id="...">; los ids se conservan como nombres de capa en Adobe Illustrator y Figma. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" version="1.1">
+<title>svggrid — 1080×1350 px · editorial</title>
+<desc>svggrid · 1080×1350 px · editorial · 1080x1350 px · ratio editorial · 3 columnas (gutter 24) · 2 filas · cuerpo 18pt · escala minor · interlineado 25.2pt · 42 medianiles</desc>
+<rect id="lienzo" x="0" y="0" width="1080" height="1350" fill="#FFFFFF"/>
+<g id="margenes">
+  <rect x="75.6" y="121.5" width="885.6" height="1080" fill="none" stroke="#FF00FF" stroke-width="0.75"/>
+</g>
+<g id="columnas">
+  <rect x="75.6" y="121.5" width="279.2" height="1080" fill="#00AEEF" fill-opacity="0.1" stroke="#00AEEF" stroke-width="0.63"/>
+  <rect x="378.8" y="121.5" width="279.2" height="1080" fill="#00AEEF" fill-opacity="0.1" stroke="#00AEEF" stroke-width="0.63"/>
+  <rect x="682" y="121.5" width="279.2" height="1080" fill="#00AEEF" fill-opacity="0.1" stroke="#00AEEF" stroke-width="0.63"/>
+</g>
+<g id="filas">
+  <rect x="75.6" y="121.5" width="885.6" height="528" fill="#00A651" fill-opacity="0.08" stroke="#00A651" stroke-width="0.63"/>
+  <rect x="75.6" y="673.5" width="885.6" height="528" fill="#00A651" fill-opacity="0.08" stroke="#00A651" stroke-width="0.63"/>
+</g>
+<g id="linea-base-tipografica">
+  <line x1="75.6" y1="121.5" x2="961.2" y2="121.5" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="146.7" x2="961.2" y2="146.7" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="171.9" x2="961.2" y2="171.9" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="197.1" x2="961.2" y2="197.1" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="222.3" x2="961.2" y2="222.3" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="247.5" x2="961.2" y2="247.5" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="272.7" x2="961.2" y2="272.7" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="297.9" x2="961.2" y2="297.9" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="323.1" x2="961.2" y2="323.1" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="348.3" x2="961.2" y2="348.3" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="373.5" x2="961.2" y2="373.5" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="398.7" x2="961.2" y2="398.7" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="423.9" x2="961.2" y2="423.9" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="449.1" x2="961.2" y2="449.1" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="474.3" x2="961.2" y2="474.3" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="499.5" x2="961.2" y2="499.5" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="524.7" x2="961.2" y2="524.7" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="549.9" x2="961.2" y2="549.9" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="575.1" x2="961.2" y2="575.1" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="600.3" x2="961.2" y2="600.3" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="625.5" x2="961.2" y2="625.5" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="650.7" x2="961.2" y2="650.7" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="675.9" x2="961.2" y2="675.9" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="701.1" x2="961.2" y2="701.1" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="726.3" x2="961.2" y2="726.3" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="751.5" x2="961.2" y2="751.5" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="776.7" x2="961.2" y2="776.7" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="801.9" x2="961.2" y2="801.9" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="827.1" x2="961.2" y2="827.1" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="852.3" x2="961.2" y2="852.3" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="877.5" x2="961.2" y2="877.5" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="902.7" x2="961.2" y2="902.7" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="927.9" x2="961.2" y2="927.9" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="953.1" x2="961.2" y2="953.1" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="978.3" x2="961.2" y2="978.3" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="1003.5" x2="961.2" y2="1003.5" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="1028.7" x2="961.2" y2="1028.7" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="1053.9" x2="961.2" y2="1053.9" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="1079.1" x2="961.2" y2="1079.1" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="1104.3" x2="961.2" y2="1104.3" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="1129.5" x2="961.2" y2="1129.5" stroke="#FF3B30" stroke-width="0.5"/>
+  <line x1="75.6" y1="1154.7" x2="961.2" y2="1154.7" stroke="#FF3B30" stroke-width="0.5"/>
+</g>
+<g id="puntos-aureos">
+  <circle cx="412.523" cy="515.654" r="6.48" fill="none" stroke="#FF9500" stroke-width="0.88"/>
+  <line x1="399.563" y1="515.654" x2="425.483" y2="515.654" stroke="#FF9500" stroke-width="0.63"/>
+  <line x1="412.523" y1="502.694" x2="412.523" y2="528.614" stroke="#FF9500" stroke-width="0.63"/>
+  <circle cx="667.477" cy="515.654" r="6.48" fill="none" stroke="#FF9500" stroke-width="0.88"/>
+  <line x1="654.517" y1="515.654" x2="680.437" y2="515.654" stroke="#FF9500" stroke-width="0.63"/>
+  <line x1="667.477" y1="502.694" x2="667.477" y2="528.614" stroke="#FF9500" stroke-width="0.63"/>
+  <circle cx="412.523" cy="834.346" r="6.48" fill="none" stroke="#FF9500" stroke-width="0.88"/>
+  <line x1="399.563" y1="834.346" x2="425.483" y2="834.346" stroke="#FF9500" stroke-width="0.63"/>
+  <line x1="412.523" y1="821.386" x2="412.523" y2="847.306" stroke="#FF9500" stroke-width="0.63"/>
+  <circle cx="667.477" cy="834.346" r="6.48" fill="none" stroke="#FF9500" stroke-width="0.88"/>
+  <line x1="654.517" y1="834.346" x2="680.437" y2="834.346" stroke="#FF9500" stroke-width="0.63"/>
+  <line x1="667.477" y1="821.386" x2="667.477" y2="847.306" stroke="#FF9500" stroke-width="0.63"/>
+</g>
+</svg>

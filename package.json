@@ -1,0 +1,39 @@
+{
+  "name": "svggrid",
+  "version": "1.0.0",
+  "description": "Genera retículas editoriales y plantillas SVG desde la terminal.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "svggrid": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "examples": "tsx scripts/makeExamples.ts",
+    "cli": "tsx src/cli.ts",
+    "preview": "tsx src/cli.ts preview"
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "keywords": [
+    "grid",
+    "typography",
+    "editorial-design",
+    "svg",
+    "golden-ratio",
+    "baseline-grid",
+    "cli"
+  ]
+}
